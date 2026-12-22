@@ -1,0 +1,12 @@
+{
+  "name": "8051-lab-bench",
+  "version": "1.0.0",
+  "description": "Browser-based 8051 microcontroller emulator with DC motor, stepper motor, ADC, DAC and keypad lab modules",
+  "author": "Dr. R. Senthilkumar, Department of ECE, Government College of Engineering Erode",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/core.test.js && node tests/modules.test.js",
+    "build": "python3 build.py"
+  },
+  "keywords": ["8051", "microcontroller", "emulator", "assembler", "education", "embedded"]
+}
